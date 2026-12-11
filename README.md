@@ -1,6 +1,6 @@
 # Yizhe Sun
 
-Systems engineer building verification-first AI research infrastructure — and applying it to Mathlib-closed Lean 4 formalizations in analytic number theory and analysis.
+I design and build verification-first AI research pipelines — currently applying them to Mathlib-closed Lean 4 mathematics (active focus on the Riemann zeta function, alongside operator/matrix analysis, ODEs, and p-adic geometry).
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--6505--5461-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-6505-5461) · **Email:** `syzroy@gmail.com` · **Full Paper Index:** [`syz51/Math`](https://github.com/syz51/Math)
 
