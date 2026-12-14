@@ -1,6 +1,6 @@
 # Yizhe Sun
 
-Building verification gates and multi-machine infrastructure for autonomous AI research agents — stress-testing them on Mathlib-closed Lean 4 formalizations (analytic number theory: pair correlation and negative moments of $\zeta(s)$, plus functional analysis & matrix inequalities).
+Building verifiable AI-driven research systems — combining agent orchestration, primary-source auditing, adversarial review, and formal proof checking, stress-tested on Mathlib-closed Lean 4 formalizations (analytic number theory: pair correlation and negative moments of $\zeta(s)$, plus functional analysis & matrix inequalities).
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--6505--5461-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-6505-5461) · **X:** [`@RoySun11`](https://x.com/RoySun11) · **Email:** `syzroy@gmail.com` · **Preprint Archive:** [`syz51/math`](https://github.com/syz51/math)
 
@@ -11,7 +11,7 @@ Building verification gates and multi-machine infrastructure for autonomous AI r
 Standalone CLIs and daemons built to catch silent agent failure (hallucinated citations, context loss across restarts, and spec drift):
 
 - **[`claimcheck`](https://github.com/syz51/claimcheck)** — deterministic Rust CLI that fails builds when prose quotes, numbers, or citations contradict their primary source text.
-- **[`research-factory`](https://github.com/syz51/research-factory)** — contract gates, provenance checks, and quality pipelines for autonomous research repositories (paired with [`papers`](https://github.com/syz51/papers) and [`prov`](https://github.com/syz51/prov)).
+- **[`research-factory`](https://github.com/syz51/research-factory)** — contract gates, provenance checks, and quality pipelines for AI research repositories (paired with [`papers`](https://github.com/syz51/papers) and [`prov`](https://github.com/syz51/prov)).
 - **[`agent-board`](https://github.com/syz51/agent-board)** — durable cross-machine work queue, file leases, and handoffs for multi-agent coding sessions (with [`agentprof`](https://github.com/syz51/agentprof) and [`ciwatch`](https://github.com/syz51/ciwatch)).
 - **[`agent-desktop`](https://github.com/syz51/agent-desktop)** — fast AX-tree computer-use daemon and MCP server across macOS and Linux Tailscale fleets.
 
