@@ -1,6 +1,6 @@
 # Yizhe Sun
 
-Building verifiable AI-driven research systems — combining agent orchestration, primary-source auditing, adversarial review, and formal proof checking, stress-tested on Mathlib-closed Lean 4 formalizations (analytic number theory: pair correlation and negative moments of $\zeta(s)$, plus functional analysis & matrix inequalities).
+Building verifiable AI-driven research harnesses — combining agent orchestration, primary-source auditing, adversarial review, and formal proof checking, stress-tested on Mathlib-closed Lean 4 formalizations (analytic number theory: pair correlation and negative moments of $\zeta(s)$, plus functional analysis & matrix inequalities).
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--6505--5461-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-6505-5461) · **X:** [`@RoySun11`](https://x.com/RoySun11) · **Email:** `syzroy@gmail.com` · **Preprint Archive:** [`syz51/math`](https://github.com/syz51/math)
 
