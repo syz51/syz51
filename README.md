@@ -1,6 +1,6 @@
 # Yizhe Sun
 
-AI systems engineer building deterministic verification gates and multi-machine agent tooling in Rust, and stress-testing them on Mathlib-closed Lean 4 formalizations (analytic number theory: pair correlation and negative moments of $\zeta(s)$, plus functional analysis & matrix inequalities).
+Building deterministic verification gates and multi-machine agent tooling in Rust, and stress-testing them on Mathlib-closed Lean 4 formalizations (analytic number theory: pair correlation and negative moments of $\zeta(s)$, plus functional analysis & matrix inequalities).
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--6505--5461-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-6505-5461) · **X:** [`@RoySun11`](https://x.com/RoySun11) · **Email:** `syzroy@gmail.com` · **Preprint Archive:** [`syz51/math`](https://github.com/syz51/math)
 
