@@ -1,12 +1,12 @@
 # Yizhe Sun
 
-Building deterministic verification gates and multi-machine agent tooling, and stress-testing them on Mathlib-closed Lean 4 formalizations (analytic number theory: pair correlation and negative moments of $\zeta(s)$, plus functional analysis & matrix inequalities).
+Building verification gates and multi-machine infrastructure for autonomous AI research agents — stress-testing them on Mathlib-closed Lean 4 formalizations (analytic number theory: pair correlation and negative moments of $\zeta(s)$, plus functional analysis & matrix inequalities).
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--6505--5461-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-6505-5461) · **X:** [`@RoySun11`](https://x.com/RoySun11) · **Email:** `syzroy@gmail.com` · **Preprint Archive:** [`syz51/math`](https://github.com/syz51/math)
 
 ---
 
-## 1. Open-Source Agent & Verification Tools
+## 1. Open-Source AI Agent & Verification Infrastructure
 
 Standalone CLIs and daemons built to catch silent agent failure (hallucinated citations, context loss across restarts, and spec drift):
 
